@@ -1,0 +1,81 @@
+import type { Component } from 'vue'
+import {
+  ApartmentOutlined,
+  AppstoreOutlined,
+  AuditOutlined,
+  BankOutlined,
+  BarChartOutlined,
+  CustomerServiceOutlined,
+  DashboardOutlined,
+  DatabaseOutlined,
+  FileTextOutlined,
+  FolderOutlined,
+  FormOutlined,
+  GiftOutlined,
+  GlobalOutlined,
+  KeyOutlined,
+  LinkOutlined,
+  LockOutlined,
+  MenuOutlined,
+  NotificationOutlined,
+  PieChartOutlined,
+  ProfileOutlined,
+  SafetyCertificateOutlined,
+  SettingOutlined,
+  ShopOutlined,
+  ShoppingCartOutlined,
+  SolutionOutlined,
+  StarOutlined,
+  TagsOutlined,
+  TeamOutlined,
+  ToolOutlined,
+  UnorderedListOutlined,
+  UserOutlined,
+  WalletOutlined,
+} from '@ant-design/icons-vue'
+
+/**
+ * 菜单图标注册表：数据库只保存图标名称，渲染时从这里取组件。
+ * 新增图标：从 @ant-design/icons-vue 引入后加入此对象即可。
+ */
+export const menuIconMap: Record<string, Component> = {
+  DashboardOutlined,
+  SettingOutlined,
+  TeamOutlined,
+  SafetyCertificateOutlined,
+  MenuOutlined,
+  ShopOutlined,
+  UnorderedListOutlined,
+  FormOutlined,
+  ProfileOutlined,
+  UserOutlined,
+  AppstoreOutlined,
+  FileTextOutlined,
+  BarChartOutlined,
+  PieChartOutlined,
+  ShoppingCartOutlined,
+  GiftOutlined,
+  TagsOutlined,
+  NotificationOutlined,
+  ToolOutlined,
+  GlobalOutlined,
+  ApartmentOutlined,
+  AuditOutlined,
+  DatabaseOutlined,
+  SolutionOutlined,
+  CustomerServiceOutlined,
+  WalletOutlined,
+  BankOutlined,
+  LockOutlined,
+  KeyOutlined,
+  StarOutlined,
+  FolderOutlined,
+  LinkOutlined,
+}
+
+export const menuIconOptions = Object.keys(menuIconMap).map((name) => ({
+  label: name.replace(/Outlined$/, ''),
+  value: name,
+}))
+
+export const DEFAULT_MENU_ICON = 'AppstoreOutlined'
